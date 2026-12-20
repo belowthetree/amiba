@@ -7,7 +7,7 @@
 <p align="center">AI-powered cross-platform instant-app platform. Describe your needs in natural language — AI generates mini-apps that run instantly in iframe sandboxes.</p>
 
 <p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
   <a href="https://vuejs.org"><img src="https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs" alt="Vue"></a>
   <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript" alt="TypeScript"></a>
   <a href="https://tauri.app"><img src="https://img.shields.io/badge/Tauri-2-FFC131?logo=tauri" alt="Tauri"></a>
@@ -479,4 +479,4 @@ Amiba features a multi-theme system. Users can freely customize the UI appearanc
 
 ## License
 
-[MIT](./LICENSE) © 2026 belowthetree
+[MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE) © 2026 belowthetree
